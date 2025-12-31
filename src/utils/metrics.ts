@@ -10,7 +10,7 @@ export const getMetrics = (): Metric[] => {
   return []
 }
 
-export const calculateImpact = (metrics: Metric[]): number => {
+export const calculateImpact = (_metrics: Metric[]): number => {
   // Placeholder implementation
   return 0
 }
